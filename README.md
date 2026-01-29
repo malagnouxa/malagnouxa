@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @Irashi26
-- 🌱 I’m currently learning py, html & css
+- 🌱 I’m currently learning py,, java, php, js, html & css
 - 📫 How to reach me : on my github profile
 - 🎓 I'm studying at university.
