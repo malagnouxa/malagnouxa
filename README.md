@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Irashi26
-- 🌱 I’m currently learning py,, java, php, js, html & css
+- 👋 Hi, I’m Alex
+- 🌱 I’m currently learning python, java, php, C#, js, html & css
 - 📫 How to reach me : on my github profile
-- 🎓 I'm studying at university.
+- 🎓 I'm studying at ENSC - Bordeaux INP.
